@@ -24,6 +24,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "pages/_app.jsx", "pages/recipe/[id].jsx", "pages/favourites/index.jsx", "pages/index.jsx", "pages/search/index.jsx"  ],
   "exclude": ["node_modules"]
 }
